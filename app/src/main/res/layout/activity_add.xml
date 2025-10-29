@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/add_enteteCategorie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:text="@string/activity.add.enteteCategorie"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/add_enteteExercice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="54dp"
+        android:text="@string/activity.add.enteteExercice"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/add_labelNomCategorie"
+        app:layout_constraintTop_toBottomOf="@+id/add_labelNomCategorie" />
+
+    <TextView
+        android:id="@+id/add_labelNomCategorie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/activity.add.labelNomCategorie"
+        app:layout_constraintStart_toStartOf="@+id/add_enteteCategorie"
+        app:layout_constraintTop_toBottomOf="@+id/add_enteteCategorie" />
+
+    <TextView
+        android:id="@+id/add_labelNomExercice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/activity.add.labelNomExercice"
+        app:layout_constraintStart_toStartOf="@+id/add_enteteExercice"
+        app:layout_constraintTop_toBottomOf="@+id/add_enteteExercice" />
+
+    <TextView
+        android:id="@+id/add_labelDescriptionExercice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:inputType="textMultiLine|text"
+        android:text="@string/activity.add.labelDescriptionExercice"
+        app:layout_constraintStart_toStartOf="@+id/add_labelNomExercice"
+        app:layout_constraintTop_toBottomOf="@+id/add_labelNomExercice" />
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="133dp"
+        android:layout_marginBottom="84dp"
+        android:hint="@string/activity.add.HolderNomCategorie"
+        android:text="@string/action_save"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/editNomCategorie"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-16dp"
+        android:layout_marginEnd="16dp"
+        android:ems="10"
+        android:hint="@string/activity.add.HolderNomCategorie"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/add_labelNomCategorie" />
+
+    <EditText
+        android:id="@+id/editNomExercice"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="69dp"
+        android:ems="10"
+        android:hint="@string/activity.add.HolderNomExercice"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        app:layout_constraintEnd_toEndOf="@+id/editNomCategorie"
+        app:layout_constraintStart_toStartOf="@+id/editNomCategorie"
+        app:layout_constraintTop_toBottomOf="@+id/editNomCategorie" />
+
+    <EditText
+        android:id="@+id/editDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:ems="10"
+        android:hint="@string/activity.add.HolderDescriptionExercice"
+        android:inputType="textPersonName"
+        android:lines="4"
+        android:minHeight="48dp"
+        app:layout_constraintEnd_toEndOf="@+id/editNomExercice"
+        app:layout_constraintStart_toStartOf="@+id/add_labelDescriptionExercice"
+        app:layout_constraintTop_toBottomOf="@+id/add_labelDescriptionExercice" />
+</androidx.constraintlayout.widget.ConstraintLayout>

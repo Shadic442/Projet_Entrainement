@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Projet_Entrainement</string>
+    <string name="details.titre.muscleCible">Muscles ciblés</string>
+    <string name="details.titre.execution">Exécution de l’exercice</string>
+    <string name="details.titre.respiration">Respiration</string>
+    <string name="details.titre.securite">Consignes de sécurité</string>
+    <string name="details.titre.variante">Variantes</string>
+
+    <string name="action_ajouter">Ajouter</string>
+    <string name="action_save">Sauvegarder</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_contactez_nous_telephone">Contactez-nous telephone</string>
+    <string name="action_contactez_nous_email">Contactez-nous email</string>
+
+    <string name="activity.add.enteteCategorie">Catégorie</string>
+    <string name="activity.add.labelNomCategorie">Nom de la catégorie :</string>
+    <string name="activity.add.HolderNomCategorie">Nom de la catégorie</string>
+
+    <string name="activity.add.enteteExercice">Exercice</string>
+    <string name="activity.add.labelNomExercice">Nom de l\'exercice :</string>
+    <string name="activity.add.HolderNomExercice">Nom de l\'exercice</string>
+    <string name="activity.add.labelDescriptionExercice">Descriiption de l\'exercice :</string>
+    <string name="activity.add.HolderDescriptionExercice">Descriiption</string>
+</resources>
